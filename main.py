@@ -12,14 +12,22 @@ def show_menu():
 def user_choice():
     choice = input("Enter your choice: ")
     if choice == "1":
-        print("Start Scraping")
+        return True
     elif choice =="2":
-        print("Goodbye!")
+        return False
     else:
-        print("Invalid choice!")
+        return False
+
+def get_search_details():
+    business = input("Enter business type: ")
+    location = input("Enter location: ")
+
+    print(f"\nBusiness: {business}")
+    print(f"Location: {location}")
 def main():
     show_banner()
     show_menu()
-    user_choice()
+    if user_choice():
+        get_search_details()
 main()
 
