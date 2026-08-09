@@ -207,7 +207,7 @@ def start_scraper(business, location, target_count=50):
     sheet.column_dimensions["E"].width = 25
     sheet.column_dimensions["F"].width = 50
 
-    workbook.save("dentist_leads.xlsx")
+    workbook.save("gym_leads.xlsx")
     print("Excel file saved successfully as 'business_leads.xlsx'")
 
 if __name__ == "__main__":
